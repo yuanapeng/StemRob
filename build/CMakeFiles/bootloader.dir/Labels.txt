@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+E:/qingchuangshidai/StemRob-esp32/StemRob/build/CMakeFiles/bootloader
+E:/qingchuangshidai/StemRob-esp32/StemRob/build/CMakeFiles/bootloader.rule
+E:/qingchuangshidai/StemRob-esp32/StemRob/build/CMakeFiles/bootloader-complete.rule
+E:/qingchuangshidai/StemRob-esp32/StemRob/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+E:/qingchuangshidai/StemRob-esp32/StemRob/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+E:/qingchuangshidai/StemRob-esp32/StemRob/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+E:/qingchuangshidai/StemRob-esp32/StemRob/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+E:/qingchuangshidai/StemRob-esp32/StemRob/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+E:/qingchuangshidai/StemRob-esp32/StemRob/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+E:/qingchuangshidai/StemRob-esp32/StemRob/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule
